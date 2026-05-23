@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardo Veneziano Tie Band - Christian Wijaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="wishlist.css">
+    <link rel="stylesheet" href="product-detail.css">
+    <link rel="stylesheet" href="overlay.css">
+    <link rel="stylesheet" href="aboutus.css">
+</head>
+<body>
+   <header class="header aboutus-green-header">
+        <div class="header-ribbon"></div>
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo-link">
+                    <div class="logo">
+                        <img src="assets/Logo.png" alt="Christian Wijaya Logo" class="logo-img">
+                    </div>
+                </a>
+                <div class="brand-name">Christian Wijaya</div>
+            </div>
+            <div class="nav-icons">
+                <a href="#" class="search-toggle-search" id="open-search-overlay">
+                    <img src="assets/Search.png" alt="Search" class="nav-icon-img">
+                </a>
+                <span id="header-account-icon" style="cursor:pointer;">
+                    <img src="assets/Account.png" alt="User" class="nav-icon-img">
+                </span>
+                <span>
+                    <img src="assets/Whislist.png" alt="Wishlist" class="nav-icon-img">
+                </span>
+            </div>
+        </div>
+        <div class="header-bottom-ribbon"></div>
+    </header>
+    <div class="header-spacer"></div>
+
+
+    <main class="product-detail-container">
+        <div class="product-content">
+            <div class="product-images">
+                <div class="image-grid">
+                    <img src="assets/L191.avif" alt="Cardo Veneziano Tie Band - Main View" class="product-img">
+                    <img src="assets/L1912.avif" alt="Detail Pattern" class="product-img">
+                    <img src="assets/L1913.avif" alt="Side View" class="product-img">
+                    <img src="assets/L1914.avif" alt ="Close Up" class="product-img">
+                </div>
+            </div>
+
+            <div class="product-info">
+                <h1 class="product-title">Extra Pocket L19 <span class="brand-badge"></span></h1>
+                <div class="product-code">E0DA</div>
+                <div class="price">€ 2299.00</div>
+
+                <div class="color-info">
+                    <div class="color-label">Color - Cognac/Sun Gold (TN15)</div>
+                    <div class="color-swatches">
+                        <div class="color-swatch cognac active" data-color="cognac" title="Cognac/Sun Gold"></div>
+                        <div class="color-swatch white" data-color="white" title="Whisper White/Sun Gold"></div>
+                        <div class="color-swatch black" data-color="black" title="Orix/Sun Gold"></div>
+                    </div>
+                </div>
+
+                <div class="product-description">
+                    The iconic Extra Pocket, the quintessential Loro Piana pouch. Versatile and contemporary, modern and effortless, the Extra Pocket can be carried by hand or crossbody thanks to its removable strap. Crafted from luxury ostrich leather, it is defined by a delicate, irregular texture and unique, meticulous finish that enhances the natural sheen and fullness of the colours.
+                </div>
+
+                <div class="product-details">
+                    <div class="details-title">Product Details</div>
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <span class="detail-label">Material:</span>
+                            <span class="detail-value">Ostrich-leather handle and shoulder strap
+Double-slider zipped closure with My Charms
+Golden metal hardware</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Dimensions:</span>
+                            <span class="detail-value">11 x 19 x 6,5 cm (4.3” x 7.5” x 2.6”)</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Made in</span>
+                            <span class="detail-value">Italy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button class="add-to-wishlist" onclick="toggleWishlist('extra-pocket-l19', this)">
+                        Add to Wishlist
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+   <div id="searchOverlay" class="search-overlay">
+        <button class="search-toggle-x" id="close-search-overlay">&times;</button>
+        <div class="search-overlay-main">
+            <aside class="search-category-sidebar">
+                <div class="sidebar-title">Categories</div>
+                <ul class="category-list">
+                    <li class="category-item" data-category="new-release">New Release</li>
+                    <li class="category-item" data-category="dresses">Dresses</li>
+                    <li class="category-item" data-category="hats">Hats</li>
+                    <li class="category-item" data-category="accessories">Accessories</li>
+                    <li class="category-item" data-category="shoes">Shoes</li>
+                    <li class="category-item" data-category="shirts">Shirts</li>
+                    <li class="category-item" data-category="pants">Pants</li>
+                    <li class="category-item" data-category="trousers">Trousers</li>
+                </ul>
+            </aside>
+            <main class="search-overlay-content">
+                <div class="search-section">
+                    <div class="search-box">
+                        <input type="text" class="search-input" placeholder="Search products..." id="searchInput">
+                    </div>
+                </div>
+                <div class="section-title">MOST SEARCHED PRODUCTS</div>
+                <div class="product-grid" id="productGrid">
+                    <div class="product-card" data-category="new-release">
+                        <div class="product-image bag-icon">👜</div>
+                        <div class="product-info">
+                            <div class="product-name">Extra Pocket L19</div>
+                            <div class="product-price">$ 1199.00</div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="new-release">
+                        <div class="product-image coral-bag">👜</div>
+                        <div class="product-info">
+                            <div class="product-name">Extra Pocket L19</div>
+                            <div class="product-price">$ 1199.00</div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="shoes">
+                        <div class="product-image shoe-icon">👞</div>
+                        <div class="product-info">
+                            <div class="product-name">Babouche Charms Walk Loafer</div>
+                            <div class="product-price">$ 1299.00</div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="hats">
+                        <div class="product-image hat-icon">👒</div>
+                        <div class="product-info">
+                            <div class="product-name">Dorothy Hat</div>
+                            <div class="product-price">$ 1199.00</div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="shirts">
+                        <div class="product-image shirt-icon">👔</div>
+                        <div class="product-info">
+                            <div class="product-name">Frederico Shirt</div>
+                            <div class="product-price">$ 2499.00</div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="shoes">
+                        <div class="product-image loafer-icon">👞</div>
+                        <div class="product-info">
+                            <div class="product-name">Summer Charms Walk Loafer</div>
+                            <div class="product-price">$ 1299.00</div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="dresses">
+                        <div class="product-image poncho-icon">👘</div>
+                        <div class="product-info">
+                            <div class="product-name">Aida Poncho</div>
+                            <div class="product-price">$ 2499.00</div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="shirts">
+                        <div class="product-image polo-icon">👕</div>
+                        <div class="product-info">
+                            <div class="product-name">Polo Shirt</div>
+                            <div class="product-price">$ 1799.00</div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="overlay.js"></script>
+    <script src="product-detail.js"></script>
+</body>
+</html>

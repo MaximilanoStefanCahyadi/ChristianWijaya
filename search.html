@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christian Wijaya - Fashion Search</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="search.css">
+</head>
+<body class="search-page">
+    <div class="search-overlay-header">
+        <span class="search-icon">
+            <img src="assets/Search.png" alt="Search" class="search-icon-img">
+        </span>
+        <input type="text" class="search-input" placeholder="Search products..." id="searchInput">
+        <button class="close-search" onclick="window.location.href='search.html'">&times;</button>
+    </div>
+    <div class="search-overlay-main">
+        <aside class="search-overlay-sidebar">
+            <div class="section-title no-margin-top">MOST SEARCHED CATEGORIES</div>
+            <div class="no-result">No results</div>
+            <div class="section-title">NEW IN</div>
+            <ul class="category-list">
+                <li class="category-item" data-category="women">Women</li>
+                <li class="category-item" data-category="men">Men</li>
+            </ul>
+            <div class="section-title">SHOP BY COLOR</div>
+            <ul class="category-list">
+                <li class="category-item" data-category="women">Women</li>
+                <li class="category-item" data-category="men">Men</li>
+            </ul>
+        </aside>
+        <main class="search-overlay-content">
+            <div class="section-title product-margin">MOST SEARCHED PRODUCTS</div>
+            <div class="product-grid" id="productGrid">
+                <div class="product-card" data-category="shoes">
+                    <div class="product-image"><img src="assets/shoe1.png" alt="Babouche Charms Walk Loafer" class="product-img"></div>
+                    <div class="product-name">Babouche Charms Walk Loafer</div>
+                    <div class="product-desc">Suede</div>
+                </div>
+                <div class="product-card" data-category="shoes">
+                    <div class="product-image"><img src="assets/shoe2.png" alt="Summer Charms Walk Loafer" class="product-img"></div>
+                    <div class="product-name">Summer Charms Walk Loafer</div>
+                    <div class="product-desc">Suede</div>
+                </div>
+                <div class="product-card" data-category="bags">
+                    <div class="product-image"><img src="assets/bag1.png" alt="Extra Pocket L19" class="product-img"></div>
+                    <div class="product-name">Extra Pocket L19</div>
+                    <div class="product-desc">Ostrich Leather</div>
+                </div>
+            </div>
+            <div class="section-title history-margin">YOU LOOKED FOR THESE PRODUCTS</div>
+            <div class="product-grid">
+                <div class="product-card" data-category="shirts">
+                    <div class="product-image"><img src="assets/polo.png" alt="Polo Shirt" class="product-img"></div>
+                    <div class="product-name">Polo Shirt</div>
+                    <div class="product-desc">Linen</div>
+                </div>
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image"><img src="assets/tie1.png" alt="Cardo Veneziano Tie Band" class="product-img"></div>
+                    <div class="product-name">Cardo Veneziano Tie Band</div>
+                    <div class="product-desc">Silk</div>
+                </div>
+                <div class="product-card" data-category="shirts">
+                    <div class="product-image"><img src="assets/shirt1.png" alt="Shirt" class="product-img"></div>
+                    <div class="product-name">Shirt</div>
+                    <div class="product-desc">Cotton</div>
+                </div>
+                <div class="product-card" data-category="hats">
+                    <div class="product-image"><img src="assets/hat1.png" alt="Hat" class="product-img"></div>
+                    <div class="product-name">Dorothy Hat</div>
+                    <div class="product-desc">Straw</div>
+                </div>
+                <div class="product-card" data-category="pants">
+                    <div class="product-image"><img src="assets/pants1.png" alt="Pants" class="product-img"></div>
+                    <div class="product-name">Pants</div>
+                    <div class="product-desc">Cashmere</div>
+                </div>
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image"><img src="assets/tie2.png" alt="Cardo Veneziano Tie Band" class="product-img"></div>
+                    <div class="product-name">Cardo Veneziano Tie Band</div>
+                    <div class="product-desc">Silk</div>
+                </div>
+                <div class="product-card" data-category="shoes">
+                    <div class="product-image"><img src="assets/sandal1.png" alt="Vera Sandal" class="product-img"></div>
+                    <div class="product-name">Vera Sandal</div>
+                    <div class="product-desc">Leather</div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

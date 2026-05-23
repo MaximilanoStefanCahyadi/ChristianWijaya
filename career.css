@@ -1,0 +1,328 @@
+.logo-img {
+    height: 38px;
+    width: auto;
+    display: inline-block;
+    vertical-align: middle;
+}
+.nav-icon-img {
+    height: 22px;
+    width: 22px;
+    vertical-align: middle;
+}
+.logo-link {
+    margin-right: 12px;
+    display: inline-block;
+}
+.header-spacer {
+    height: 90px;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f8f6f3;
+    color: #333;
+    line-height: 1.6;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.18), rgba(0,0,0,0.18)), url('assets/career-hero.jpg') center/cover no-repeat;
+    min-height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    border-bottom: 1px solid #e0e0e0;
+}
+.hero-section::before {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url('assets/career-hero.jpg') center 0/cover no-repeat;
+    opacity: 0.95;
+    z-index: 1;
+}
+.hero-title {
+    position: relative;
+    z-index: 2;
+    font-size: 3.2rem;
+    font-weight: 300;
+    letter-spacing: 8px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.18);
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    background: none;
+    text-align: center;
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    .hero-section {
+        min-height: 120px;
+    }
+    .hero-title {
+        font-size: 1.5rem;
+        letter-spacing: 3px;
+        padding: 12px 0 8px 0;
+    }
+}
+
+
+.main-container {
+    max-width: 800px;
+    margin: -60px auto 0;
+    padding: 0 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.form-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.form-header {
+    padding: 40px 40px 20px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+.form-header h2 {
+    font-size: 1.2rem;
+    color: #666;
+    font-weight: normal;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+.required-note {
+    font-size: 0.85rem;
+    color: #999;
+    margin-bottom: 20px;
+}
+
+.form-content {
+    padding: 40px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 0.98rem;
+    font-weight: 500;
+}
+.required {
+    color: #d32f2f;
+}
+
+.form-input, .form-select, .form-textarea, .file-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    font-size: 0.98rem;
+    color: #333;
+    background: white;
+    transition: border-color 0.3s ease;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+    outline: none;
+    border-color: #B8860B;
+}
+.form-textarea {
+    min-height: 120px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+.file-input {
+    padding: 10px;
+    background: #fafafa;
+    cursor: pointer;
+}
+
+.checkbox-container {
+    margin: 30px 0;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 4px;
+}
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+.checkbox-input {
+    margin-top: 3px;
+    transform: scale(1.1);
+}
+.checkbox-label {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.5;
+}
+.privacy-link {
+    color: #B8860B;
+    text-decoration: none;
+}
+.privacy-link:hover {
+    text-decoration: underline;
+}
+
+.submit-container {
+    text-align: center;
+    padding-top: 20px;
+}
+#submitBtn, .submit-btn {
+    background: #5a6b4f;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 4px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#submitBtn:hover, .submit-btn:hover {
+    background: #4a5a3f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(90, 107, 79, 0.3);
+}
+#submitBtn:disabled, .submit-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.file-name {
+    display: inline-block;
+    margin-left: 10px;
+    color: #666;
+    font-size: 1.05rem;
+}
+
+@media (max-width: 900px) {
+    .main-container {
+        max-width: 98vw;
+        margin: -30px auto 0;
+        padding: 0 8px;
+    }
+    .form-card {
+        margin-bottom: 18px;
+    }
+    .form-content {
+        padding: 18px 8px;
+    }
+    .form-header {
+        padding: 18px 8px 8px 8px;
+    }
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-section {
+        min-height: 80px;
+    }
+    .hero-title {
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+        padding: 8px 0 4px 0;
+    }
+    .main-container {
+        margin-top: -10px;
+        padding: 0 2vw;
+    }
+    .form-content {
+        padding: 8px 2vw;
+    }
+    .form-header {
+        padding: 8px 2vw 4px 2vw;
+    }
+    .form-header h2 {
+        font-size: 0.95rem;
+    }
+    .form-label {
+        font-size: 0.92rem;
+    }
+    #submitBtn, .submit-btn {
+        font-size: 0.95rem;
+        padding: 10px 6px;
+    }
+    .form-input, .form-select, .form-textarea {
+        font-size: 0.92rem;
+        padding: 8px 6px;
+    }
+    .form-row {
+        gap: 6px;
+    }
+}
+
+.search-overlay-header .close-search {
+    margin-left: auto;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #a16800;
+    cursor: pointer;
+    padding: 8px 16px;
+    transition: color 0.2s;
+}
+.search-overlay-header .close-search:hover {
+    color: #324D3E;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+}
+
+.search-toggle-x {
+    position: absolute;
+    top: 16px;
+    right: 32px;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    color: #a16800;
+    z-index: 4000;
+    display: none;
+    cursor: pointer;
+}
+
+.search-overlay-main {
+    overflow-y: auto;
+    height: 100%;
+    display: flex;
+    gap: 32px;
+}
+
+.search-overlay.active .search-toggle-x {
+    display: block;
+}
+
+.career-page .header {
+    background: var(--primary-green);
+}

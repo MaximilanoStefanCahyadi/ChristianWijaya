@@ -1,0 +1,201 @@
+.allLooks-header-spacer {
+    height: 90px;
+}
+
+.aboutus-green-header {
+    background: var(--primary-green) !important;
+    color: #fff;
+}
+
+.looks-section {
+    padding: 40px 0 0 0;
+}
+
+.looks-title {
+    text-align: center;
+    font-family: 'Crimson Text', serif;
+    font-size: 2.2rem;
+    color: #3a2b1c;
+    margin-bottom: 18px;
+}
+
+.looks-rows {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    max-width: 1400px;
+    margin: 0 auto 60px auto;
+}
+
+.looks-row {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    width: 100%;
+}
+
+.look-card {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    overflow: hidden;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.look-image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+
+.look-img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.look-info {
+    padding: 18px 20px 16px 20px;
+    width: 100%;
+}
+
+.look-title {
+    font-family: 'Crimson Text', serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #3a2b1c;
+    margin-bottom: 6px;
+}
+
+.look-desc {
+    font-size: 1rem;
+    color: #7c6b5a;
+    margin-bottom: 10px;
+}
+
+.look-products {
+    font-size: 0.98rem;
+    color: #324D3E;
+    margin-bottom: 6px;
+}
+
+.look-view-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 7px 22px;
+    border-radius: 20px;
+    background: #a16800;
+    color: #fff;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.18s;
+}
+
+.look-view-btn:hover {
+    background: #324D3E;
+}
+
+.look-modal-bg {
+    position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.5); z-index: 9999; display: flex; align-items: center; justify-content: center;
+}
+
+.look-modal {
+    background: #fff; border-radius: 16px; max-width: 600px; width: 95%; padding: 32px 28px 24px 28px; position: relative;
+    box-shadow: 0 4px 32px rgba(0,0,0,0.13);
+}
+
+.look-modal-close {
+    position: absolute; top: 12px; right: 18px; font-size: 2rem; background: none; border: none; color: #a16800; cursor: pointer;
+}
+
+.look-modal-title {
+    font-family: 'Crimson Text', serif; font-size: 1.5rem; font-weight: 600; color: #3a2b1c; margin-bottom: 12px; text-align: center;
+}
+
+.look-modal-products {
+    display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; margin-top: 18px;
+}
+
+.look-modal-product {
+    background: #f8f8f8; border-radius: 10px; padding: 12px 10px; width: 120px; text-align: center;
+}
+
+.look-modal-product img {
+    width: 90px; height: 90px; object-fit: cover; border-radius: 8px; margin-bottom: 6px;
+}
+
+.look-modal-product-name {
+    font-size: 1rem; color: #3a2b1c; font-family: 'Crimson Text', serif;
+}
+
+.logo-link { margin-right: 12px; display: inline-block; }
+.logo-img { height: 38px; width: auto; display: inline-block; vertical-align: middle; }
+.nav-brand { display: flex; align-items: center; }
+.nav-icon-img { height: 22px; width: 22px; vertical-align: middle; }
+
+
+@media (max-width: 1100px) {
+    .looks-rows {
+        max-width: 98vw;
+        gap: 28px;
+    }
+    .looks-row {
+        gap: 18px;
+    }
+    .look-card {
+        width: 240px;
+    }
+    .look-img {
+        height: 320px;
+    }
+}
+
+@media (max-width: 800px) {
+    .looks-row {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+    .look-card {
+        width: 48vw;
+        min-width: 160px;
+        max-width: 320px;
+    }
+    .look-img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 600px) {
+    .allLooks-header-spacer {
+        height: 60px;
+    }
+    .looks-title {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+    }
+    .looks-rows {
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    .looks-row {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    .look-card {
+        width: 95vw;
+        min-width: 0;
+        max-width: 99vw;
+        padding: 0;
+    }
+    .look-img {
+        height: 120px;
+    }
+}

@@ -1,0 +1,280 @@
+.aboutus-green-header {
+    background: #324D3E !important;
+    color: #fff;
+}
+
+.aboutus-header-spacer {
+    height: 90px;
+}
+
+.logo-img {
+    height: 38px;
+    width: auto;
+    display: inline-block;
+    vertical-align: middle;
+}
+.nav-icon-img {
+    height: 22px;
+    width: 22px;
+    vertical-align: middle;
+}
+.logo-link {
+    margin-right: 12px;
+    display: inline-block;
+}
+
+.priority-section {
+    background-color: #f5f3f0;
+    padding: 0;
+    margin: 0;
+}
+.priority-content {
+    display: flex;
+    min-height: 60vh;
+    align-items: stretch;
+}
+.priority-text {
+    flex: 1;
+    background-color: #4a5d4a;
+    color: #d4af37;
+    padding: 80px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.priority-text h2 {
+    font-size: 2.8rem;
+    margin-bottom: 40px;
+    color: #d4af37;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+.priority-text p {
+    font-size: 1.35rem;
+    line-height: 1.8;
+    color: #d4af37;
+    font-weight: 300;
+    text-align: justify;
+    letter-spacing: 0.5px;
+}
+.priority-image {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+.priority-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.craftsmanship {
+    padding: 100px 0;
+    background-color: #f5f3f0;
+    text-align: center;
+}
+.craft-title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #d4af37;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+.craft-description {
+    font-size: 1.25rem;
+    line-height: 1.8;
+    color: #8b7355;
+    max-width: 800px;
+    margin: 0 auto 60px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+.craft-image {
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 0;
+    overflow: hidden;
+}
+.craft-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.sustainable {
+    background-color: #4a5d4a;
+    padding: 100px 0;
+    text-align: center;
+}
+.sustainable h2 {
+    font-size: 2.3rem;
+    margin-bottom: 80px;
+    color: #d4af37;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+.sustainable-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 80px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+.sustainable-item {
+    text-align: center;
+}
+.sustainable-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    color: #7db3a3;
+}
+.sustainable-item h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #7db3a3;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+.sustainable-item p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #7db3a3;
+    font-weight: 300;
+}
+
+
+.mission {
+    padding: 120px 0;
+    background-color: #f5f3f0;
+    text-align: center;
+}
+.mission h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    color: #666;
+    font-weight: 300;
+    letter-spacing: 3px;
+}
+.mission .author {
+    font-size: 1.2rem;
+    color: #999;
+    font-style: italic;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+/* Custom Icons */
+.icon-hand::before {
+    content: "🤲";
+}
+.icon-leaf::before {
+    content: "🌿";
+}
+.icon-hourglass::before {
+    content: "⧗";
+}
+
+@media (max-width: 900px) {
+    .priority-content {
+        flex-direction: column;
+    }
+    .priority-text {
+        padding: 60px 40px;
+    }
+    .priority-text h2 {
+        font-size: 2rem;
+    }
+    .sustainable-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+    .craft-title,
+    .sustainable h2 {
+        font-size: 1.6rem;
+    }
+    .mission h2 {
+        font-size: 2rem;
+    }
+}
+@media (max-width: 600px) {
+    .priority-text {
+        padding: 40px 30px;
+    }
+    .sustainable {
+        padding: 80px 0;
+    }
+    .craftsmanship {
+        padding: 80px 0;
+    }
+    .mission {
+        padding: 80px 0;
+    }
+    .priority-text h2 {
+        font-size: 1.3rem;
+    }
+    .craft-title,
+    .sustainable h2 {
+        font-size: 1.1rem;
+    }
+    .mission h2 {
+        font-size: 1.3rem;
+    }
+}
+
+.search-overlay-header .close-search {
+    margin-left: auto;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #a16800;
+    cursor: pointer;
+    padding: 8px 16px;
+    transition: color 0.2s;
+}
+.search-overlay-header .close-search:hover {
+    color: #324D3E;
+}
+
+.search-toggle-x {
+    display: none;
+    position: absolute;
+    top: 16px;
+    right: 32px;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    color: #a16800;
+    z-index: 4000;
+}
+
+.search-overlay-main {
+    overflow-y: auto;
+    height: 100%;
+    display: flex;
+    gap: 32px;
+}
+
+.search-overlay-content {
+    flex: 1;
+}
+
+.search-section {
+    max-width: 500px;
+    margin: 0 auto 32px auto;
+}
+
+.search-box {
+    position: relative;
+}
+
+.section-title {
+    margin-bottom: 24px;
+}
